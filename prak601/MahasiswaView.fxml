@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+
+<TableView fx:id="table" prefWidth="300.0" prefHeight="400.0"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="prak601.MahasiswaController">
+    <columns>
+        <TableColumn fx:id="colNim" text="NIM" />
+        <TableColumn fx:id="colNama" text="Nama" />
+    </columns>
+</TableView>
